@@ -1,0 +1,48 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# PyInstaller
+build/
+dist/
+
+# Temporary files
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large map datasets (use the compressed archive instead)
+/data/*.graphml
+
+# Backup files
+*.backup
+
+# Runtime cache
+cache/
+
+# Build output
+build/
+dist/
+
+# Python cache
+__pycache__/
+
+# Virtual environment
+.venv/
+
+# IDE settings
+.idea/
