@@ -1,4 +1,4 @@
-# SmartRouting – Smart Urban Routing System
+﻿# SmartRouting â€“ Smart Urban Routing System
 
 A Python-based urban route-finding application designed to explore and compare different pathfinding algorithms using Tehran's road network.
 
@@ -27,17 +27,17 @@ A Python-based urban route-finding application designed to explore and compare d
 
 ```text
 AI_Routing_Project/
-├── ai/
-├── assets/
-├── data/
-│   └── tehran_graph.zip
-├── main.py
-├── analytics.py
-├── locations.py
-├── routing_engine.py
-├── SmartRouting.spec
-├── requirements.txt
-└── README.md
+â”œâ”€â”€ ai/
+â”œâ”€â”€ assets/
+â”œâ”€â”€ data/
+â”‚   â””â”€â”€ tehran_graph.zip
+â”œâ”€â”€ main.py
+â”œâ”€â”€ analytics.py
+â”œâ”€â”€ locations.py
+â”œâ”€â”€ routing_engine.py
+â”œâ”€â”€ SmartRouting.spec
+â”œâ”€â”€ requirements.txt
+â””â”€â”€ README.md
 ```
 
 ## Running from Source
@@ -51,11 +51,11 @@ AI_Routing_Project/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/elyasimaral6/SmartRouting.git
 cd AI_Routing_Project
 ```
 
-Replace `YOUR_REPOSITORY_URL` with the actual GitHub repository URL.
+
 
 ### 2. Install Dependencies
 
@@ -128,4 +128,5 @@ License information will be added when the project license is selected.
 
 ---
 
-**SmartRouting – Exploring Urban Routes Through Intelligent Algorithms.**
+**SmartRouting â€“ Exploring Urban Routes Through Intelligent Algorithms.**
+
